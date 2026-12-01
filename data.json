@@ -1,12 +1,7 @@
 {
-  "last_updated": "30/11/2026 23:44:11",
+  "last_updated": "01/12/2026 16:20:07",
   "total_tasks": 22,
   "events": [
-    {
-      "title": "Post-test ออกกำลังกายให้หุ่นกระชับ closes",
-      "due_date": "2026-11-30T23:59:00",
-      "description": "เปิดให้เข้าทำต้ังเเต่วันที่ 23 พ.ย. - 30 พ.ย. 69 เท่านั้นค่ะ\n"
-    },
     {
       "title": "Lab Submission is due",
       "due_date": "2026-12-02T00:00:00",
@@ -111,6 +106,11 @@
       "title": "Pre-test การดูเเลผู้สูงวัยให้มีสุขภาพดี opens",
       "due_date": "2027-01-25T09:00:00",
       "description": "เปิดให้ทำต้ังเเต่วันที่ 25 ม.ค. - 1 ก.พ. 70 เวลา 15.00 น. เท่านั้นค่ะ\n"
+    },
+    {
+      "title": "Upload ส่งงาน Assignment is due",
+      "due_date": "2027-01-29T23:59:00",
+      "description": "* Upload file VDO ลง YouTube\n\t* ส่ง ลิงก์ VDO ใน LMS2 โดยใส่ช่องว่าง online text \n\n"
     }
   ]
 }
