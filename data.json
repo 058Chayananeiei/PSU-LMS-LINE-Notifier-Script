@@ -1,6 +1,6 @@
 {
-  "last_updated": "09/12/2026 04:51:30",
-  "total_tasks": 21,
+  "last_updated": "09/12/2026 17:54:46",
+  "total_tasks": 22,
   "events": [
     {
       "title": "Lab Submission is due",
@@ -11,6 +11,11 @@
       "title": "รายงาน สัปดาห์ที่ 2 -3 is due",
       "due_date": "2026-12-11T00:00:00",
       "description": "มี 2 หัวข้อ\n\n1. Chatbot ช่วย นศ ตามในไฟล์\n\n2. Chatbot ตอบคำถามเรื่อง กลโกงไซเบอร์\n"
+    },
+    {
+      "title": "Upload ส่งงาน Group Assignment is due",
+      "due_date": "2026-12-11T23:59:00",
+      "description": "* Upload file VDO ลง YouTube\n\t* ส่ง ลิงก์ VDO ใน LMS2 โดยใส่ช่องว่าง online text \n\n"
     },
     {
       "title": "หลักสูตรด้านการคุ้มครองข้อมูลส่วนบุคคล สำหรับประชาชนทั่วไป is due",
