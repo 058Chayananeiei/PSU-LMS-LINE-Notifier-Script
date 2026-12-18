@@ -1,7 +1,12 @@
 {
-  "last_updated": "18/12/2026 06:29:02",
-  "total_tasks": 19,
+  "last_updated": "18/12/2026 11:56:35",
+  "total_tasks": 21,
   "events": [
+    {
+      "title": "Attendance",
+      "due_date": "2026-12-18T12:00:00",
+      "description": ""
+    },
     {
       "title": "คำถามทบทวน-ตอบคำถามต่อไปนี้ (ส่งไฟล์ PDF) is due",
       "due_date": "2026-12-21T00:00:00",
@@ -10,6 +15,11 @@
     {
       "title": "Lab Submission is due",
       "due_date": "2026-12-24T00:00:00",
+      "description": ""
+    },
+    {
+      "title": "งานกลุ่ม ในชั้นเรียน is due",
+      "due_date": "2026-12-25T00:00:00",
       "description": ""
     },
     {
