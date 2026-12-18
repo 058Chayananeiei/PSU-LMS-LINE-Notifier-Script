@@ -1,12 +1,7 @@
 {
-  "last_updated": "18/12/2026 11:56:35",
-  "total_tasks": 21,
+  "last_updated": "18/12/2026 18:07:02",
+  "total_tasks": 25,
   "events": [
-    {
-      "title": "Attendance",
-      "due_date": "2026-12-18T12:00:00",
-      "description": ""
-    },
     {
       "title": "คำถามทบทวน-ตอบคำถามต่อไปนี้ (ส่งไฟล์ PDF) is due",
       "due_date": "2026-12-21T00:00:00",
@@ -106,6 +101,31 @@
       "title": "Post-test การดูเเลผู้สูงวัยให้มีสุขภาพดี closes",
       "due_date": "2027-02-08T23:59:00",
       "description": "เปิดให้ทำต้ังเเต่วันที่ 1 ก.พ. - 8 ก.พ. 70 เท่านั้นค่ะ\n"
+    },
+    {
+      "title": "สอบย่อย-การป้องกันหลอดเลือดอุดตัน closes",
+      "due_date": "2027-02-16T14:59:00",
+      "description": ""
+    },
+    {
+      "title": "ข้อสอบ-ไขมันสูง closes",
+      "due_date": "2027-02-16T14:59:00",
+      "description": ""
+    },
+    {
+      "title": "Quiz ไขมันสูง closes",
+      "due_date": "2027-02-16T14:59:00",
+      "description": ""
+    },
+    {
+      "title": "Quiz การป้องกันหลอดเลือดอุดตัน closes",
+      "due_date": "2027-02-16T14:59:00",
+      "description": ""
+    },
+    {
+      "title": "ข้อสอบ อาหารชะลอวัย opens",
+      "due_date": "2027-02-16T16:00:00",
+      "description": "ยืดเวลาให้ทำภายใน 9 ตุลาคม 2569\n"
     }
   ]
 }
