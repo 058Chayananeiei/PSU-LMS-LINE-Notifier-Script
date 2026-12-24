@@ -1,6 +1,6 @@
 {
-  "last_updated": "24/12/2026 07:07:12",
-  "total_tasks": 29,
+  "last_updated": "24/12/2026 19:16:03",
+  "total_tasks": 30,
   "events": [
     {
       "title": "งานกลุ่ม ในชั้นเรียน is due",
@@ -30,6 +30,11 @@
     {
       "title": "แบบฝึกหัด3 closes",
       "due_date": "2026-12-28T05:12:00",
+      "description": ""
+    },
+    {
+      "title": "Lab Submission is due",
+      "due_date": "2026-12-31T00:00:00",
       "description": ""
     },
     {
@@ -135,7 +140,7 @@
     {
       "title": "ข้อสอบ อาหารชะลอวัย opens",
       "due_date": "2027-02-16T16:00:00",
-      "description": "ยืดเวลาให้ทำภายใน 9 ตุลาคม 2569\n"
+      "description": ""
     },
     {
       "title": "Quiz การกินของหวานและคาร์โบไฮเดตรขัดสีมากๆ มีผลต่อสุขภาพอย่างไร opens",
