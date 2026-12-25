@@ -1,17 +1,7 @@
 {
-  "last_updated": "25/12/2026 12:36:02",
-  "total_tasks": 30,
+  "last_updated": "26/12/2026 00:09:50",
+  "total_tasks": 28,
   "events": [
-    {
-      "title": "Upload ส่งงาน KM Assignment is due",
-      "due_date": "2026-12-25T23:59:00",
-      "description": "* Upload file VDO ลง YouTube\n\t* ส่ง ลิงก์ VDO ใน LMS2 โดยใส่ช่องว่าง online text \n\n"
-    },
-    {
-      "title": "Upload file - ส่ง Paper ต้นฉบับ (.pdf) is due",
-      "due_date": "2026-12-25T23:59:00",
-      "description": ""
-    },
     {
       "title": "แบบฝึกหัด1 closes",
       "due_date": "2026-12-28T04:52:00",
