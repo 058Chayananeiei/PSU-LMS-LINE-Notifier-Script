@@ -1,6 +1,6 @@
 {
-  "last_updated": "25/12/2026 03:31:14",
-  "total_tasks": 29,
+  "last_updated": "25/12/2026 12:36:02",
+  "total_tasks": 30,
   "events": [
     {
       "title": "Upload ส่งงาน KM Assignment is due",
@@ -36,6 +36,11 @@
       "title": "Quiz วิธีดูแลผิวเสียให้ดีขึ้น closes",
       "due_date": "2026-12-31T23:50:00",
       "description": "ข้อสอบเป็นแบบ T/F จำนวน 10 ข้อ 10 นาที (10 คะแนน) \n\nเปิดให้ทำเพียงครั้งเดียวในระหว่างวันที่ 16 พฤศจิกายน 2569 เวลา 6:00 น. - 31 ธันวาคม 2569 เวลา 23:50 น.\n\nหากมีข้อสงสัยหรือไม่สามารถเข้าทำข้อสอบได้ ให้แจ้ง pilaiwanwadee.h@psu.ac.th ทันที\n\n \n"
+    },
+    {
+      "title": "ส่งเป็น PDF -&gt; จัดทำรายงานสรุปเรื่อง SLA จำนวนไม่เกิน 3 หน้าเอสี่ จากเอกสาร 2 ฉบับที่แนบต่อไปนี้ ในประเด็น SLA ของงาน นศ is due",
+      "due_date": "2027-01-01T00:00:00",
+      "description": "* อธิบายงานที่นักศึกษาต้องการศึกษาเรื่อง SLA ความยาว 1 หน้า A4 เช่น โครงงานสอบจบ โปรแกรมที่สนใจ เป็นต้น \n\t* อ่านเอกสาร Software Maintenance in a Service Level Agreement: Controlling the Customers Expectations เพื่อเข้าใจการบริหารความคาดหวังของลูกค้า แล้วสรุปการบริหารความคาดหวังของลูกค้าในโครงการข้อ 1 ที่เสนอมา 1 หน้า A4\n\t* ศึกษา Service Level Agreement - Sample #1\nแล้วเขียน short form contract used to both document the SLA and report monthly on your project's status. One of these is produced for each service provided. ในหน้า 3 ของรายงาน\n\n"
     },
     {
       "title": "รายงานจำแนกระดับความเสี่ยงระบบ AI (รวม Regulatory timeline) is due",
